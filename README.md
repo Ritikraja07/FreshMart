@@ -1,6 +1,6 @@
 # 🛒 FreshMart
 
-A modern and responsive grocery store web application built using **HTML5**, **CSS3**, and **Vanilla JavaScript**. FreshMart simulates a real-world online grocery shopping experience, allowing users to browse grocery items, view product layouts, and navigate through a smooth, mobile-friendly interface.
+A modern and responsive front-end grocery storefront UI built using **HTML5**, **CSS3**, and **Vanilla JavaScript**. FreshMart presents a grocery storefront interface for browsing items and viewing product layouts through a smooth, mobile-friendly interface. It is a front-end UI project only: it does not include a back end, checkout or payment processing.
 
 ---
 
